@@ -132,6 +132,9 @@ Svaki GIT radni direktorijum na svakom računaru predstavlja kompletan **repozit
 1. _git shortlog -s -n_  -> ispisuje broj commitova po contributorima
 1. _git branch ime_ -> pravljenje nove grane
 1. _git checkout ime-grane_ -> promena grane
+1. _git checkout -b ime-grane_ -> istovremeno kreiranje nove grane i prelazak na nju
+1. _git merge grana-na-koju-mergujemo grana-koju-pripajamo_ - Spajanje grana
+1. _git branch -d ime-grane_ - Brisanje grane
 
 
 ## .gitignore
