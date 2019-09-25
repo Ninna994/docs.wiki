@@ -129,6 +129,9 @@ Svaki GIT radni direktorijum na svakom računaru predstavlja kompletan **repozit
 1. _git pussh -u origin --all_ -> kada smo promenili origin da dodamos sve na git
 1. _git rev-list --count HEAD ili branch name_ -> prebrojati broj commitova unutar jednog git repozitorijuma
 1. _git shortlog -s -n_  -> ispisuje broj commitova po contributorima
+1. _git branch ime_ -> pravljenje nove grane
+1. _git checkout ime-grane_ -> promena grane
+
 
 ## .gitignore
 
