@@ -127,7 +127,7 @@ Svaki GIT radni direktorijum na svakom računaru predstavlja kompletan **repozit
 1. _git push -u_ -> kada pushujemo na remote server prvi put pushovanje izmena koje su mozda odradjene lokalno van git-a
 1. _git pull_ -> povlacenje novih izmena sa remote servera tako da se sve izmene koje su na serveru primene na lokalni repozitorijum
 1. _git remote set-url origin URL_ -> menjanje origina na vec postojeci git
-1. _git pussh -u origin --all_ -> kada smo promenili origin da dodamos sve na git
+1. _git push -u origin --all_ -> kada smo promenili origin da dodamos sve na git
 1. _git rev-list --count HEAD ili branch name_ -> prebrojati broj commitova unutar jednog git repozitorijuma
 1. _git shortlog -s -n_  -> ispisuje broj commitova po contributorima
 1. _git branch ime_ -> pravljenje nove grane
