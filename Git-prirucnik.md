@@ -89,13 +89,14 @@ Svaki GIT radni direktorijum na svakom računaru predstavlja kompletan **repozit
 
 1. _pwd_  -> u kom se folderu nalazimo
 1. _exit_ -> izlaz iz terminala
-1. _clear_  ->brisanje prethodnih komandi i rezultata iz terminala
+1. _clear_  -> brisanje prethodnih komandi i rezultata iz terminala
 1. _cd lokacija_ -> change directory (promeni direktorijum)
 1. _cd ~_ -> odlazak na root folder
 1. _cd .._ -> povratak na jedan folder iznad trenutnog foldera
 1. _md naziv_ -> make directory (napravi direktorijum)
 1. _ls_ -> sta se trenutno nalazi u folderu u kom se nalazimo
 1. _cat fajl_ -> čitanje sadržaja nekog fajla
+1. _code ime-fajla_ -> otvaranje fajla u VSCode
 
 ## Komande za git
 
