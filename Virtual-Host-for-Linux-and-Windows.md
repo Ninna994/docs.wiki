@@ -27,7 +27,7 @@
 1. go to C:\xampp\apache\conf\httpd.conf
 2. find Supplemental configuration section at the end, and locate the following section (around line 500), Remove the # from the beginning of the second line so the section now looks like this:
 
-* ```xml
+* ```
     #Virtual hosts
     Include conf/extra/httpd-vhosts.conf
   ```
@@ -36,7 +36,7 @@
 
 1. Restart XAMPP and now run in your browser :
 
-* ```xml
+* ```
     example.com
   ```
 
@@ -47,7 +47,7 @@
   1. go to /etc/
   1. Open the "hosts" file and  insert:
 
-  * ```xml
+  * ```
     127.0.0.1       localhost
     127.0.0.1       test.com
     127.0.0.1       example.com //this is another website
@@ -57,7 +57,7 @@
 
   1. go to /opt/lamp/etc/extra/httpd-vhosts.conf
 
-  * ```xml
+  * ```
       <VirtualHost *:80>
         DocumentRoot "/opt/lamp/htdocs/test"
         ServerName test.com
@@ -65,7 +65,7 @@
     ```
   2. Be sure to have this in the end of the document:
 
-    * ```xml
+    * ```
     <VirtualHost *:80>
       DocumentRoot "/opt/lamp/htdocs/"
     </VirtualHost>
@@ -76,7 +76,7 @@
   1. go to /opt/lamp/etc/httpd.conf
   2. find Supplemental configuration section at the end, and locate the following section (around line 500), Remove the # from the beginning of the second line so the section now looks like this:
 
-  * ```xml
+  * ```
       #Virtual hosts
       Include conf/extra/httpd-vhosts.conf
     ```
@@ -85,6 +85,6 @@
 
   1. Restart XAMPP and now run in your browser :
 
-  * ```xml
+  * ```
       www.test.com
     ```
