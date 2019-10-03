@@ -15,8 +15,6 @@
 1. [Variables](#variables)
 1. [Variables](#variables)
 
-
-
 ### Sass Features
 
 1. **Variables**
@@ -128,4 +126,4 @@ when we have same principals in multiple selectors
 
 1. **Color functions**
    * darken(color, percentage);
-   * lighten(color, percentage);<!-- TOC -->autoauto- [Advanced CSS CheatSheet](#advanced-css-cheatsheet)auto  - [by Ninna](#by-ninna)auto    - [Table of Contents](#table-of-contents)auto    - [Sass Features](#sass-features)auto    - [Sass Syntax](#sass-syntax)auto    - [Sass Functionality](#sass-functionality)auto    - [Variables](#variables)auto    - [Mixins](#mixins)auto    - [Nesting](#nesting)auto    - [Extends](#extends)auto    - [Functions](#functions)autoauto<!-- /TOC -->
+   * lighten(color, percentage);
