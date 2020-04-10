@@ -1,12 +1,12 @@
 # Table of contents
 
 - [System information](#system-information)
-- [USER INFORMATION AND MANAGEMENT](#user-information-and-management)
-- [FILE AND DIRECTORY COMMANDS](#file-and-directory-commands)
-- [FILE PERMISSIONS](#file-permissions)
-- [NETWORKING](#networking)
+- [User information and management](#user-information-and-management)
+- [File and directory commands](#file-and-directory-commands)
+- [File permissions](#file-permissions)
+- [Networking](#networking)
 - [Installing and updating things](#installing-and-updating-things)
-- [SEARCH](#search)
+- [Search](#search)
 
 ### System information
 
