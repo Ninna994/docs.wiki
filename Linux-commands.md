@@ -3,6 +3,7 @@
 - [System information](#system-information)
 - [User information and management](#user-information-and-management)
 - [File and directory commands](#file-and-directory-commands)
+- [Directory information](#directory-information)
 - [File permissions](#file-permissions)
 - [Networking](#networking)
 - [Installing and updating things](#installing-and-updating-things)
@@ -52,6 +53,13 @@ nano what # terminal text editor
 vi what # terminal text eitor 
 gedit what # GUI editor
 updatedb # updating terminal database
+```
+
+# Directory navigation
+```shell
+cd .. #go to one level up
+cd  # Go to the $HOME directory
+cd /etc # Change to the /etc directory
 ```
 
 ###  FILE PERMISSIONS
