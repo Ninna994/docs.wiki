@@ -3,7 +3,7 @@
 - [System information](#system-information)
 - [User information and management](#user-information-and-management)
 - [File and directory commands](#file-and-directory-commands)
-- [Directory information](#directory-information)
+- [Directory navigation](#directory-navigation)
 - [File permissions](#file-permissions)
 - [Networking](#networking)
 - [Installing and updating things](#installing-and-updating-things)
@@ -55,7 +55,7 @@ gedit what # GUI editor
 updatedb # updating terminal database
 ```
 
-# Directory navigation
+### Directory navigation
 ```shell
 cd .. #go to one level up
 cd  # Go to the $HOME directory
