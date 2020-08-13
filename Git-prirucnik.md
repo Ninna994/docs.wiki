@@ -146,6 +146,20 @@ U ovaj fajl stavljamo foldere i fajlove koje ne želimo da stage-ujemo. Princip 
    */.log
    */.jpg
    ```
+U slučaju node_modules i novog projekta proces je sledeći
+
+1. U gitignore kucamo:
+   ```js
+      'node_modules/' is added in this '.gitignore'
+   ```
+2. U terminalu kucamo
+   
+   ```bash
+      git rm -r --cached node_modules
+      git commit -m 'Remove the now ignored directory node_modules'
+      git push origin master
+   ```
+
 
 ## Dodavanje SSH
 
