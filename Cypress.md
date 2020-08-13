@@ -1,4 +1,4 @@
-# Installation
+## Installation
 
 1. npm installation
    ```js
@@ -9,7 +9,7 @@
    ./node_modules/.bin/cypress open
    ```
 
-# Adding nom open command to scripts in package.json
+## Adding npm open command to scripts in package.json
    ```js
    "scripts": {
      "cypress:open": "cypress open"
