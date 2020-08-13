@@ -16,3 +16,7 @@
    }
    In terminal: npm run cypress:open
    ```
+
+## Adding first script
+
+* In cypress folder under *integration* folder add file with *.js* extension
