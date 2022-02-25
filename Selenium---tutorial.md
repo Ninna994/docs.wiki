@@ -54,4 +54,52 @@
    * Close and quit are doing seeminglz the same thing but there are certain differences. 
    * close() method closes only the originally opened window by selenium
    * quit() method closes ALL opened windows that are created by Selenium
+1. sendKeys() - type into filed
+1. click()
+1. getText()
+1. Implicit timeout **HACK**
+   * implicitly wait X seconds before failing test - set globally after declaring driver object
+   ```java
+    driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(2))
+   ```
+1. 
+
+
+# Selectors
+
+## ID
+
+```java
+driver.findElement(By.id("inputUsername"));
+```
+
+## Class name
+
+```java
+driver.findElement(By.className("inputUsername"));
+```
+
+## CSS Selectors
+
+```java
+driver.findElement(By.cssSelector(".inputUsername"));
+driver.findElement(By.cssSelector("#inputUsername"));
+driver.findElement(By.cssSelector("#inputUsername:nth-child(5)"));
+```
+
+## Link text - works only for <a> tags
+
+```java
+driver.findElement(By.linkText("Forgot your password?"));
+```
+
+## XPath
+
+* Install SelectorsHub plugin [Download link](https://selectorshub.com/?_gl=1%2Aymop6k%2A_ga%2AMTQ2Nzg3NzYzMi4xNjQ1ODI1NjUw%2A_ga_QWQKMJK5M3%2AMTY0NTgyNTY0OS4xLjAuMTY0NTgyNTY0OS4w%2A_ga_912NBDY7JJ%2AMTY0NTgyNTY0OS4xLjAuMTY0NTgyNTY0OS4w)
+
+```java
+driver.findElement(By.cssSelector(".inputUsername"));
+```
+
+
 
