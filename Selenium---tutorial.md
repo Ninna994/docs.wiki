@@ -38,8 +38,8 @@
         Webdriver driver = new FirefoxDriver();
    ```
 1. Edge driver 
-   *
-   * 
+   * Download msedgedriver for current version of Edge
+   * [Link for download](https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver/)
    ```java
         System.setProperty("webdriver.edge.driver", "C:\\Program Files\\Drivers\\msedgedriver.exe");
         WebDriver driver = new EdgeDriver();
