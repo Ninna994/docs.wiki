@@ -57,11 +57,6 @@
 1. sendKeys() - type into filed
 1. click()
 1. getText()
-1. Implicit timeout **HACK**
-   * implicitly wait X seconds before failing test - set globally after declaring driver object
-   ```java
-    driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(2))
-   ```
 1. 
 
 
@@ -85,6 +80,8 @@ driver.findElement(By.className("inputUsername"));
 driver.findElement(By.cssSelector(".inputUsername"));
 driver.findElement(By.cssSelector("#inputUsername"));
 driver.findElement(By.cssSelector("#inputUsername:nth-child(5)"));
+//contains text - =*
+
 ```
 
 ## Link text - works only for <a> tags
@@ -96,10 +93,37 @@ driver.findElement(By.linkText("Forgot your password?"));
 ## XPath
 
 * Install SelectorsHub plugin [Download link](https://selectorshub.com/?_gl=1%2Aymop6k%2A_ga%2AMTQ2Nzg3NzYzMi4xNjQ1ODI1NjUw%2A_ga_QWQKMJK5M3%2AMTY0NTgyNTY0OS4xLjAuMTY0NTgyNTY0OS4w%2A_ga_912NBDY7JJ%2AMTY0NTgyNTY0OS4xLjAuMTY0NTgyNTY0OS4w)
+* //tagname[@attribute='value'][index]
+* div > p -> //div/p
+* bytext - //button[text()='Log Out']
+
 
 ```java
 driver.findElement(By.cssSelector(".inputUsername"));
 ```
+# Assertions
 
+## TestNG assertions
+
+1. Assert.assertEquals(actual, expected)
+1. 
+
+# Common errors and solutions
+
+## Element not yet visible - Implicit timeout **HACK**
+
+* implicitly wait X seconds before failing test - set globally after declaring driver object
+   * this means that Selenium waits for object to appear on page for X seconds before failing test
+   ```java
+    driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(2))
+   ```
+* ElementClickInterceptedException - common in SPA(single Page Apps - React and Angular)
+   * When moving from one view to another give some wait
+      ```java
+         Thread.sleep(1000);
+      ```
+
+
+   
 
 
