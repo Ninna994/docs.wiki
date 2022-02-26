@@ -11,12 +11,14 @@
    * [TestNG](https://mvnrepository.com/artifact/org.testng/testng)
 1. 
 
-# General Terms
+# Classes and objects used in Selenium
 
-### Selenium
-### Maven
-### WebDriver
-### 
+1. driver - as mentioned on driver setting
+1. dropdown
+   ```java
+      WebElement name = driver.findElement(By.id("ID"));
+      Select dropdown =  new Select(name);
+   ```
 
 
 # Drivers
@@ -48,7 +50,14 @@
 
 # Webdriver methods
 
-1. get()
+1. get() - by default waits for page to load
+1. navigate().to("URL") - navigate while in script
+   ```java
+      driver.navigate().to("https://rahulshettyacademy");
+      // browser back and forward
+      driver.navigate().back();
+      driver.navigate().forward();
+   ```
 1. getCurrentUrl()
 1. close() and quit()
    * Close and quit are doing seeminglz the same thing but there are certain differences. 
@@ -57,8 +66,19 @@
 1. sendKeys() - type into filed
 1. click()
 1. getText()
-1. 
+1. manage() - configurations
+   ```java
+      // max, min, fullscreen
+      driver.manage().window().maximize();
+   ```
 
+# Dropdown methods
+
+1. selectByIndex()
+1. selectByValue() - what is the exact value of option
+1. selectByVisibleText() - what we see as users
+1. getFirstSelectedOption()
+1. 
 
 # Selectors
 
@@ -96,6 +116,8 @@ driver.findElement(By.linkText("Forgot your password?"));
 * //tagname[@attribute='value'][index]
 * div > p -> //div/p
 * bytext - //button[text()='Log Out']
+* sibling to sibling -> //header/div/button/following-sibling::TAGNAME[INDEX]
+* child to parent (reverse)-> //header/div/button/parent::TAGNAME[INDEX]
 
 
 ```java
@@ -105,7 +127,7 @@ driver.findElement(By.cssSelector(".inputUsername"));
 
 ## TestNG assertions
 
-1. Assert.assertEquals(actual, expected)
+1. Assert.assertEquals(actual, expected);
 1. 
 
 # Common errors and solutions
