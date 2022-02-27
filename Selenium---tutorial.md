@@ -72,13 +72,31 @@
       driver.manage().window().maximize();
    ```
 
-# Dropdown methods
+# Dropdown methods / Checkboxes
 
 1. selectByIndex()
 1. selectByValue() - what is the exact value of option
 1. selectByVisibleText() - what we see as users
 1. getFirstSelectedOption()
-1. 
+1. isSelected() - returns true or false
+
+* snippet for listing all elements of list and clicking on one particular
+   ```java
+      List<WebElement> options = driver.findElements(By.cssSelector(".ui-menu-item a"));
+
+        for (WebElement option :options){
+            if(option.getText().equalsIgnoreCase("India")){
+                option.click();
+                break;
+            }
+        }
+   ```
+
+* Static dropdown selection
+   ```java
+          WebElement staticDropdown = driver.findElement(By.id("exampleFormControlSelect1"));
+           Select dropdown = new Select(staticDropdown);
+   ```
 
 # Selectors
 
@@ -117,7 +135,9 @@ driver.findElement(By.linkText("Forgot your password?"));
 * div > p -> //div/p
 * bytext - //button[text()='Log Out']
 * sibling to sibling -> //header/div/button/following-sibling::TAGNAME[INDEX]
-* child to parent (reverse)-> //header/div/button/parent::TAGNAME[INDEX]
+* child to parent (reverse)-> //header/div/button/parent::TAGNAME[INDEX].
+* second occurance of xpath -> (xpath)[2]
+* parent to child -> //xpath SPACE //xpath
 
 
 ```java
@@ -128,7 +148,7 @@ driver.findElement(By.cssSelector(".inputUsername"));
 ## TestNG assertions
 
 1. Assert.assertEquals(actual, expected);
-1. 
+1. .assertFalse, .assertTrue
 
 # Common errors and solutions
 
@@ -144,6 +164,12 @@ driver.findElement(By.cssSelector(".inputUsername"));
       ```java
          Thread.sleep(1000);
       ```
+* ALERT switching and methods
+   ```java
+      driver.switchTo().alert();
+      // .accept(), .getText(), .dismiss()  
+   ```
+
 
 
    
