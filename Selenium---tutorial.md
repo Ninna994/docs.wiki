@@ -152,24 +152,23 @@ driver.findElement(By.cssSelector(".inputUsername"));
 
 # Common errors and solutions
 
-## Element not yet visible - Implicit timeout **HACK**
-
-* implicitly wait X seconds before failing test - set globally after declaring driver object
-   * this means that Selenium waits for object to appear on page for X seconds before failing test
-   ```java
-    driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(2))
-   ```
-* ElementClickInterceptedException - common in SPA(single Page Apps - React and Angular)
-   * When moving from one view to another give some wait
-      ```java
-         Thread.sleep(1000);
-      ```
 * ALERT switching and methods
    ```java
       driver.switchTo().alert();
       // .accept(), .getText(), .dismiss()  
    ```
-
+* Synchronization in Selenium
+   * **Implicit Wait** - *set globally* - wait for X seconds before failing test. If content is loaded before X seconds test continues - it does not wait for X seconds to pass first
+      ```java
+          driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(2))
+      ```
+   * **Explicit Wait** - target specific element or scenario and set wait period
+       ```java
+          WebDriverWait w = new WebDriverWait(driver,Duration.ofSeconds(5));
+          w.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector("span.promo-info")));
+      ```
+   * **Thread.sleep** - part of Java, no actions during that time - explicit - it will wait for exactly X seconds
+   * **Fluent wait**
 
 
    
