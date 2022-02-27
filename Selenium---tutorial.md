@@ -168,7 +168,7 @@ driver.findElement(By.cssSelector(".inputUsername"));
           w.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector("span.promo-info")));
       ```
    * **Thread.sleep** - part of Java, no actions during that time - explicit - it will wait for exactly X seconds
-   * **Fluent wait**
+   * **Fluent wait** - keeps repeatedly finding of element at _regular intervals_ of time until the object gets found. Webdriver Wait keeps finding element for every millisecond until object gets found. [Link for information](https://www.selenium.dev/selenium/docs/api/java/org/openqa/selenium/support/ui/FluentWait.html)
 
 
    
