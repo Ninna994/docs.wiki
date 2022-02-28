@@ -71,6 +71,9 @@
       // max, min, fullscreen
       driver.manage().window().maximize();
    ```
+1. keyDown(Keys.KEY) - Simulate pressing the key
+1. .switchTo().defaultContent(); - to switch to default content on page 
+
 
 # Dropdown methods / Checkboxes
 
@@ -143,6 +146,39 @@ driver.findElement(By.linkText("Forgot your password?"));
 ```java
 driver.findElement(By.cssSelector(".inputUsername"));
 ```
+
+# Actions / Child Windows / iFrames
+
+## Actions - Class that handles actions in Selenium
+
+```java
+  // contextClick() - right click
+  Actions a = new Actions(driver);
+  a.moveToElement(element).contextClick().build().perform();
+  a.moveToElement(element).click().keyDown(Keys.SHIFT).sendKeys("hello").doubleClick().build().perform();
+  a.dragAndDrop(element, elementDestination).build().perform();
+```
+
+## Child Windows - tabs, new windows
+
+```java
+   //        how many windows is opened in Selenium - get all of them and set them in collection Set
+        Set<String> windows = driver.getWindowHandles(); //[parentId, childId]
+        Iterator<String> it = windows.iterator();
+        String parentId = it.next(); // [0] index
+        String childId = it.next(); //[1] index, for all additional we can add more variables and type it.next();
+//        we need to switch to child window
+        driver.switchTo().window(childId);
+```
+
+## iFrames
+
+```java
+ driver.switchTo().frame(driver.findElement(By.cssSelector("")));
+driver.switchTo().frame(0); //by index
+```
+
+
 # Assertions
 
 ## TestNG assertions
@@ -169,6 +205,14 @@ driver.findElement(By.cssSelector(".inputUsername"));
       ```
    * **Thread.sleep** - part of Java, no actions during that time - explicit - it will wait for exactly X seconds
    * **Fluent wait** - keeps repeatedly finding of element at _regular intervals_ of time until the object gets found. Webdriver Wait keeps finding element for every millisecond until object gets found. [Link for information](https://www.selenium.dev/selenium/docs/api/java/org/openqa/selenium/support/ui/FluentWait.html)
+
+* Change SCOPE of driver
+
+```java
+WebElement footerDriver = driver.findElement(By.id("gf-BIG"));
+// use footerDriver as regular driver
+```
+
 
 
    
