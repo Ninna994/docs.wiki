@@ -70,6 +70,7 @@
    ```java
       // max, min, fullscreen
       driver.manage().window().maximize();
+      driver.manage().deleteAllCookies() // or delete cookie with name, delete only one cookie... 
    ```
 1. keyDown(Keys.KEY) - Simulate pressing the key
 1. .switchTo().defaultContent(); - to switch to default content on page 
@@ -185,6 +186,14 @@ driver.switchTo().frame(0); //by index
 
 1. Assert.assertEquals(actual, expected);
 1. .assertFalse, .assertTrue
+1. SOFT ASSERTIONS - test continues after failing until finished. 
+   ```java
+       SoftAssert soft = new SoftAssert();
+       soft.assertTrue(responseCode < 400, "The link with text" + link.getText() + " is broken with code " + responseCode);
+       // after all code executed, outside all loops
+       soft.assertAll();
+   ```
+
 
 # Common errors and solutions
 
@@ -211,6 +220,42 @@ driver.switchTo().frame(0); //by index
 ```java
 WebElement footerDriver = driver.findElement(By.id("gf-BIG"));
 // use footerDriver as regular driver
+```
+
+* SSL Certificate hack
+
+```java
+        ChromeOptions options = new ChromeOptions();
+        // FirefoxOptions options = new FirefoxOptions();
+        options.setAcceptInsecureCerts(true);
+        
+        System.setProperty("webdriver.chrome.driver", "C:\\Program Files\\Drivers\\chromedriver.exe");
+        WebDriver driver = new ChromeDriver(options);    
+```
+
+* Screenshots in Selenium
+
+```java
+        File src = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
+        Files.copy(src,new File("C:/Users/Ina/Desktop/screenshots/screenshot.png"));
+```
+
+* Scan all links and check if there are any broken ones
+
+```java
+        List<WebElement> links = driver.findElements(By.cssSelector("li[class='gf-li'] a"));
+        SoftAssert soft = new SoftAssert();
+        for (WebElement link : links) {
+
+            String url = link.getAttribute("href");
+            HttpURLConnection conn = (HttpURLConnection) new URL(url).openConnection();
+            conn.setRequestMethod("HEAD");
+            conn.connect();
+            int responseCode = conn.getResponseCode();
+            soft.assertTrue(responseCode < 400, "The link with text" + link.getText() + " is broken with code " + responseCode);
+
+        }
+        soft.assertAll();
 ```
 
 
