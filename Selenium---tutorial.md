@@ -102,6 +102,20 @@
            Select dropdown = new Select(staticDropdown);
    ```
 
+# Selenium Relative locators
+
+* above()
+* below()
+* toLeftOf()
+* toRightOf()
+
+```java
+import static org.openqa.selenium.support.locators.RelativeLocator.*;
+
+  driver.findElement(with(By.tagName("label")).above(nameEditBox));
+```
+
+
 # Selectors
 
 ## ID
@@ -162,15 +176,24 @@ driver.findElement(By.cssSelector(".inputUsername"));
 
 ## Child Windows - tabs, new windows
 
-```java
-   //        how many windows is opened in Selenium - get all of them and set them in collection Set
-        Set<String> windows = driver.getWindowHandles(); //[parentId, childId]
-        Iterator<String> it = windows.iterator();
-        String parentId = it.next(); // [0] index
-        String childId = it.next(); //[1] index, for all additional we can add more variables and type it.next();
-//        we need to switch to child window
-        driver.switchTo().window(childId);
-```
+* switching to child windows and back
+   ```java
+      //        how many windows is opened in Selenium - get all of them and set them in collection Set
+          Set<String> windows = driver.getWindowHandles(); //[parentId, childId]
+           Iterator<String> it = windows.iterator();
+           String parentId = it.next(); // [0] index
+           String childId = it.next(); //[1] index, for all additional we can add more variables and type       it.next();
+   //        we need to switch to child window
+           driver.switchTo().window(childId);
+   ```
+
+* invoking child windows
+
+   ```java
+      driver.switchTo().newWindow(WindowType.TAB);
+      driver.switchTo().newWindow(WindowType.WINDOW);
+   ```
+ 
 
 ## iFrames
 
@@ -238,7 +261,19 @@ WebElement footerDriver = driver.findElement(By.id("gf-BIG"));
 ```java
         File src = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
         Files.copy(src,new File("C:/Users/Ina/Desktop/screenshots/screenshot.png"));
+        
+        // partial screenshots of WebElements
+ File file =  nameField.getScreenshotAs(OutputType.FILE);
+
+        FileUtils.copyFile(file, new File("C:/Users/inani/OneDrive/Desktop/logo.png"));
+
+// importujemo klase: 
+import org.apache.commons.io.FileUtils;
+import java.io.File;
+import org.openqa.selenium.OutputType;
 ```
+
+
 
 * Scan all links and check if there are any broken ones
 
