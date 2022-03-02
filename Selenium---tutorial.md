@@ -293,6 +293,12 @@ import org.openqa.selenium.OutputType;
         soft.assertAll();
 ```
 
+* Get height and width of element
+
+   ```java
+    nameField.getRect().getDimension().getWidth()
+   ```
+
 
 
    
