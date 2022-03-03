@@ -324,6 +324,28 @@ import org.openqa.selenium.OutputType;
     nameField.getRect().getDimension().getWidth()
    ```
 
+# Selenium Grid TODO
+
+Smart proxy server that makes running tests in parallel on multiple machines
+
+* [Documentation](https://www.selenium.dev/documentation/grid/)
+* [Download JAR](https://www.selenium.dev/downloads/) - Selenium Server(Grid)
+* To start hub - ```bash java -jar selenium-server-<version>.jar hub```
+* Check webdrivers - ```bash java -jar selenium-server-4.1.2.jar node --detect-drivers true ```
+   ![image](https://user-images.githubusercontent.com/17597140/156654651-88d01171-93f5-45b3-8cdd-7615513c6550.png)
+
+
+## CDP - Chrome DevTools Protocol
+
+* [Link](https://chromedevtools.github.io/devtools-protocol/)
+* Selenium methods wrap CDP protocols to grant access to Chrome DevTools directly from automated tests
+* 
+
+
+
+
+
+
 
 
    
