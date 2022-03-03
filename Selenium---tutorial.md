@@ -20,6 +20,31 @@
       Select dropdown =  new Select(name);
    ```
 
+# Properties file
+* src/data.properties
+
+   ```java
+        // data.properties
+      browser=chrome
+     url="rahulshettyacademy.com"
+        // class
+      public static void main(String[] args) throws IOException {
+        Properties prop = new Properties();
+        FileInputStream fis = new FileInputStream("C:\\Users\\inani\\OneDrive\\Desktop\\Selenium\\src\\data.properties");
+        prop.load(fis);
+        System.out.println(prop.getProperty("browser"));
+
+      //set property locally
+      prop.setProperty("browser", "firefox");
+      
+      // set property back into file
+      prop.setProperty("browser", "firefox");
+
+       FileOutputStream  fos = new FileOutputStream("C:\\Users\\inani\\OneDrive\\Desktop\\Selenium\\src\\data.properties");
+       prop.store(fos, null);
+    }
+   ```
+
 
 # Drivers
 
