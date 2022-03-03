@@ -18,7 +18,7 @@
 # pom.xml
 
 * Dependencies / plugins
-   * Maven surefire plugin - executes all test cases
+   * Maven surefire plugin - executes all test cases - + configuration for testng.xml
 
 
       ```xml
@@ -26,6 +26,11 @@
                  <groupId>org.apache.maven.plugins</groupId>
                  <artifactId>maven-surefire-plugin</artifactId>
                  <version>3.0.0-M5</version>
+          <configuration>
+          <suiteXmlFiles>
+            <suiteXmlFile>testng.xml</suiteXmlFile>
+          </suiteXmlFiles>
+        </configuration>
              </plugin>
       ```
    * Maven surefire commands
@@ -34,4 +39,7 @@
          mvn compile - check syntax errors
          mvn test - trigger test execution
       ```
+
+
+
 
