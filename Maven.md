@@ -7,7 +7,9 @@
 
 # Installation
 
-* Install maven locally!!!!!!!!!!
+* Install maven locally - [Download link](https://maven.apache.org/download.cgi)
+   * Copy path to file and add to sys variables as MAVEN_HOME
+   * Add path to /bin folder to Path - click and then new
 * [Link for maven repository](https://mvnrespository.com)
 * [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
 * install dependencies in pom.xml
@@ -35,11 +37,18 @@
       ```
    * Maven surefire commands
       ```bash
+         mvn --version
          mvn clean - delete all temporary files - recommended before execution
          mvn compile - check syntax errors
          mvn test - trigger test execution
          mvn -Dtest=TestName test - run a single test
       ```
+   * Maven common problems with compiling [Link](https://roufid.com/no-compiler-is-provided-in-this-environment/)
+   * Profiling
+      * Make <profiles><profile> annotation with id - NAme of them and paste build tag inside to make multiple profiles
+         ```xml mvn test -PRegression ```
+
+
 
 
 
