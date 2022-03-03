@@ -38,6 +38,7 @@
          mvn clean - delete all temporary files - recommended before execution
          mvn compile - check syntax errors
          mvn test - trigger test execution
+         mvn -Dtest=TestName test - run a single test
       ```
 
 
