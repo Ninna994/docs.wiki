@@ -71,6 +71,10 @@
         System.setProperty("webdriver.edge.driver", "C:\\Program Files\\Drivers\\msedgedriver.exe");
         WebDriver driver = new EdgeDriver();
    ```
+1. Chrome driver to invoke DEV tools
+   ```java
+      ChromeDriver driver = new ChromeDriver();
+   ```
 
 
 # Webdriver methods
