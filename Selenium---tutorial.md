@@ -74,6 +74,9 @@
 1. Chrome driver to invoke DEV tools
    ```java
       ChromeDriver driver = new ChromeDriver();
+      DevTools devTools  = driver.getDevTools();
+      // create session
+      devTools.createSession();
    ```
 
 
@@ -343,7 +346,8 @@ Smart proxy server that makes running tests in parallel on multiple machines
 
 * [Link](https://chromedevtools.github.io/devtools-protocol/)
 * Selenium methods wrap CDP protocols to grant access to Chrome DevTools directly from automated tests
-* 
+* ```java driver.send(); ```
+* ```java driver.
 
 
 
