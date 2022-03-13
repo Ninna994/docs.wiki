@@ -394,6 +394,16 @@ Explanation behind this method - collect all objects referred to one page and pu
    * resources
 1. Make main/resources/base class and data.properties file inside resources 
 1. In all classes in test folder add **extends base**
+1. Add testng.xml and import it into maven pom.xml
+1. Add log4j for logging
+1. Add listeners for screenshots on fail
+   ```java
+      public class Listeners implements ITestListener {
+          
+      
+      }
+
+   ```
 1. 
 
 
