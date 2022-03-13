@@ -62,7 +62,7 @@
 
    ```java
         System.setProperty("webdriver.gecko.driver", "C:\\Program Files\\Drivers\\geckodriver.exe");
-        Webdriver driver = new FirefoxDriver();
+        WebDriver driver = new FirefoxDriver();
    ```
 1. Edge driver 
    * Download msedgedriver for current version of Edge
@@ -348,6 +348,56 @@ Smart proxy server that makes running tests in parallel on multiple machines
 * Selenium methods wrap CDP protocols to grant access to Chrome DevTools directly from automated tests
 * ```java driver.send(); ```
 * ```java driver.
+
+## POM
+
+Explanation behind this method - collect all objects referred to one page and put them in one file. After that make Test cases and take necessary items from those object files. 
+
+1. Page Object Classes - Define objects and make contructor for current Object Class. Then return all those in separate functions
+   ```java
+    // Object Model  
+    WebDriver driver;
+
+    public RediffLoginPage(WebDriver driver) {
+        this.driver = driver;
+    }
+    
+    By username = By.id("login1");
+    
+    public WebElement EmailId(){
+        return driver.findElement(username);
+    }
+   ```
+   ```java
+      // Class
+     //  define drivers as usual
+     RediffLoginPage rdLogin = new RediffLoginPage(driver);
+    access all methods via rdLogin
+   ```
+1. Page Factory
+   ```java
+      @FindBy(id = "login1")
+      WebElement username;
+
+      public WebElement homeLink(){
+        return  username;
+    }
+   ```
+
+## Framework steps from scratch
+
+1. Create Maven project
+   * create from archetype - quickstart
+   * install dependencies TestNG and Selenium
+1. Make packages in main/java
+   * pageObjects
+   * resources
+1. Make main/resources/base class and data.properties file inside resources 
+1. In all classes in test folder add **extends base**
+1. 
+
+
+
 
 
 
