@@ -78,6 +78,15 @@
       // create session
       devTools.createSession();
    ```
+1. Chrome headless
+   ```java
+      // chrome headless
+            ChromeOptions options = new ChromeOptions();
+            options.addArguments("headless");
+            //execute in Chrome driver
+            System.setProperty("webdriver.chrome.driver", System.getProperty("user.dir") +"\\src\\main    \\java\\resources\\drivers\\chromedriver.exe");
+            driver = new ChromeDriver(options);
+   ```
 
 
 # Webdriver methods
@@ -383,6 +392,7 @@ Explanation behind this method - collect all objects referred to one page and pu
         return  username;
     }
    ```
+1. New method for POM - cleaner way. 
 
 ## Framework steps from scratch
 
@@ -399,13 +409,11 @@ Explanation behind this method - collect all objects referred to one page and pu
 1. Add listeners for screenshots on fail
    ```java
       public class Listeners implements ITestListener {
-          
-   
       }
 
    ```
    * [Link for TestNg Wiki](https://github.com/Ninna994/docs/wiki/TestNG)
-1. 
+
 
 
 
