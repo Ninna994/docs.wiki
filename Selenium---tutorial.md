@@ -369,6 +369,8 @@ Explanation behind this method - collect all objects referred to one page and pu
 
     public RediffLoginPage(WebDriver driver) {
         this.driver = driver;
+       // if Page Factory is used bellow line is necessary
+       PageFactory.initElements(driver, this);
     }
     
     By username = By.id("login1");
